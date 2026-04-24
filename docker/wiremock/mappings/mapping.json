@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPathPattern": "/event-scores/(.*)"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "transformers": ["response-template"],
+    "body": "{\n  \"eventId\": \"{{request.pathSegments.[1]}}\",\n  \"currentScore\": \"{{randomInt lower=0 upper=5}}:{{randomInt lower=0 upper=5}}\"\n}"
+  }
+}

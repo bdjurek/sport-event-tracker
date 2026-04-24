@@ -1,0 +1,23 @@
+### Register live event
+POST localhost:8080/events/status
+Content-Type: application/json
+
+{
+  "id": "dummyEvent1",
+  "isLive": true
+}
+
+### Register "not live" event
+POST localhost:8080/events/status
+Content-Type: application/json
+
+{
+  "id": "dummyEvent2",
+  "isLive": false
+}
+
+### Bad request - empty request payload
+POST localhost:8080/events/status
+Content-Type: application/json
+
+{}

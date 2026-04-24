@@ -1,0 +1,2 @@
+### Get current event score
+GET localhost:8081/event-scores/dummyEventId
